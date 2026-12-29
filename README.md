@@ -5,8 +5,8 @@
 
 <sub>That helix is real genetic code: translate its seven codons into amino acids and you get K‑E‑N‑N‑E‑T‑H.</sub>
 
-I build ML models, AI agents, and products for science, especially **computational biology**.
-EECS + Business (M.E.T.) at **UC Berkeley**.
+I study EECS + Business at **UC Berkeley** in the M.E.T. program. I build machine learning models,
+AI agents, and products for **biology**.
 
 - 🧬 **ML for biology:** models for drug repurposing, aging, and disease
 - 🤖 **AI agents:** LLM systems that plan, use tools, and show evidence you can check
@@ -29,7 +29,7 @@ secured 6 contracted projects with labs and bio software companies for 36 studen
 | Project | What it is | Stack |
 |---|---|---|
 | [**Query-to-Chart Agent**](https://github.com/kennethsarip/query-to-chart-agent) | Full-stack app that turns natural-language questions into cited charts over 10k clinical trial records. The LLM only plans; deterministic code computes every number, enforced by 15 verification checks | FastAPI · React · PostgreSQL · Docker |
-| **Molecular Search Engine** | Ranks 1M purchasable compounds by structural similarity to a query molecule in 36 ms | Python · NumPy · RDKit · SQLite · Streamlit |
+| [**Molecular Search Engine**](https://github.com/kennethsarip/molecular_search_engine) | Ranks 1M purchasable compounds by structural similarity to a query molecule in 36 ms | Python · NumPy · RDKit · SQLite · Streamlit |
 | [**DrugDev**](https://github.com/kennethsarip/DrugDev) | Early-stage drug discovery toolkit: predicts solubility from a molecule's structure and filters FDA-approved drugs by Lipinski's Rule of Five | Python · RDKit · scikit-learn · Streamlit |
 | [**iDiagnosis**](https://github.com/kennethsarip/iDiagnosis) | Alzheimer's screening prototype that streams EEG from a consumer headset and classifies it with a Random Forest | Python · scikit-learn · SciPy · Muse EEG |
 
