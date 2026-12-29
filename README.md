@@ -18,7 +18,7 @@ I'm an EECS + Business student in **UC Berkeley's M.E.T. program**, and I build 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Mission Playback System** | I took a basic orbital simulator and made it live, so you can watch up to 32 bodies move as the simulation runs, scrub back through it, and compare runs side by side | Flask · PostgreSQL · React · Rust |
+| [**Mission Playback System**](https://github.com/kennethsarip/mission_playback_system) | I took a basic orbital simulator and made it live, so you can watch up to 32 bodies move as the simulation runs, scrub back through it, and compare runs side by side | Flask · PostgreSQL · React · Rust |
 | [**Fount**](https://github.com/kennethsarip/memoverse) | A mobile app that's like Duolingo for memorizing the Bible, with spaced repetition, XP, and streaks, and it works offline too | React Native · Expo · TypeScript · Supabase |
 | [**TrustBooks**](https://github.com/kennethsarip/trustbooks)<br>🥉 3rd Place, Berkeley 10² | An AI auditor for QuickBooks that looks for fraud by comparing each transaction with the vendor's history, and remembers what it learns for next time | TypeScript · Express · PostgreSQL |
 | [**VacationGenius**](https://github.com/kennethsarip/VacationGenius)<br>🏆 Best Use of Redpanda | A team of agents that watches hotel prices as they stream in through Redpanda, scores the deals, and emails you the good ones | Next.js · Redpanda · PostgreSQL |
