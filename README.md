@@ -3,19 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Kenneth Sarip: machine learning, AI agents, and products for biology. A DNA helix whose codons spell KENNETH.">
 </picture>
 
-<sub>The helix is real genetic code, and if you translate it into amino acids it spells my name.</sub>
-
 I'm an EECS + Business student in **UC Berkeley's M.E.T. program**, and I build machine learning models, AI agents, and products for **biology**.
-
-### Experience
-
-Since October 2026 I've been the Machine Learning Team Lead (Contract) at **DrugRepAI**, where I lead a 10-person R&D team designing models that link genes to diseases and can explain why, so that approved drugs can be matched to new conditions.
-
-I spent the summer of 2026 as a software engineering intern at **Rubi Labs**, a company that makes carbon-negative textiles. I shipped the platform they use for enzyme engineering, got an LLM extractor to 98% field accuracy, and built an assay pipeline that turned two hours of lab data analysis into two minutes.
-
-Before that, I was a Machine Learning Engineer (Contract) at **NeuroAge Therapeutics** from February to May 2026. I trained a model that predicts a person's biological age from their blood proteins, using data from 50k UK Biobank participants. It was off by 4.75 years on average, and I was able to go from 1,460 proteins down to 10 features while keeping 96% of the baseline R².
-
-I got my start in research at **Stanford** in the summer of 2025, studying whether near-infrared light could stand in for an MRI when tracking the fluid that flows around the brain. At Berkeley, I was also External Vice President of **Computational Biology @ Berkeley** in 2026, where I pitched labs and bio software companies and brought in 6 contracted projects for 36 students.
 
 ### Biology projects
 
