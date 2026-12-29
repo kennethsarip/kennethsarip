@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Kenneth Sarip: machine learning, AI agents, and products for biology. A DNA helix whose codons spell KENNETH.">
 </picture>
 
-I'm an EECS + Business student in **UC Berkeley's M.E.T. program**, and I build machine learning models, AI agents, and products for **biology**.
+I'm a student studying EECS + Business in **UC Berkeley's M.E.T. program**, interested in building ML models, AI agents, and products for **biology**.
 
 ### Biology projects
 
