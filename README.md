@@ -5,8 +5,8 @@
 
 <sub>That helix is real genetic code: translate its seven codons into amino acids and you get K‑E‑N‑N‑E‑T‑H.</sub>
 
-I build machine learning models, AI agents, and products for science, especially **computational
-biology**. I study EECS + Business at **UC Berkeley** in the M.E.T. program.
+I build ML models, AI agents, and products for science, especially **computational biology**.
+EECS + Business (M.E.T.) at **UC Berkeley**.
 
 - 🧬 **ML for biology:** models for drug repurposing, aging, and disease
 - 🤖 **AI agents:** LLM systems that plan, use tools, and show evidence you can check
@@ -29,6 +29,7 @@ secured 6 contracted projects with labs and bio software companies for 36 studen
 | Project | What it is | Stack |
 |---|---|---|
 | [**Query-to-Chart Agent**](https://github.com/kennethsarip/query-to-chart-agent) | Full-stack app that turns natural-language questions into cited charts over 10k clinical trial records. The LLM only plans; deterministic code computes every number, enforced by 15 verification checks | FastAPI · React · PostgreSQL · Docker |
+| **Molecular Search Engine** | Ranks 1M purchasable compounds by structural similarity to a query molecule in 36 ms | Python · NumPy · RDKit · SQLite · Streamlit |
 | [**DrugDev**](https://github.com/kennethsarip/DrugDev) | Early-stage drug discovery toolkit: predicts solubility from a molecule's structure and filters FDA-approved drugs by Lipinski's Rule of Five | Python · RDKit · scikit-learn · Streamlit |
 | [**iDiagnosis**](https://github.com/kennethsarip/iDiagnosis) | Alzheimer's screening prototype that streams EEG from a consumer headset and classifies it with a Random Forest | Python · scikit-learn · SciPy · Muse EEG |
 
@@ -36,6 +37,7 @@ secured 6 contracted projects with labs and bio software companies for 36 studen
 
 | Project | What it is | Stack |
 |---|---|---|
+| **Mission Playback System** | Extended a basic orbital simulator into a live playback platform: simulations of up to 32 bodies run as background jobs and stream to the browser, with scrubbing, run comparison, and parameter sweeps | Flask · PostgreSQL · React · Rust |
 | [**Fount**](https://github.com/kennethsarip/memoverse) | Gamified mobile learning app for iOS and Android ("Duolingo for Bible memory"): spaced repetition, XP, streaks, and offline support | React Native · Expo · TypeScript · Supabase |
 | [**TrustBooks**](https://github.com/kennethsarip/trustbooks)<br>🥉 3rd Place, Berkeley 10² | AI fraud auditing for QuickBooks: RAG over each vendor's transaction history with GPT-4, plus a memory loop that improves future retrievals | TypeScript · Express · PostgreSQL |
 | [**VacationGenius**](https://github.com/kennethsarip/VacationGenius)<br>🏆 Best Use of Redpanda | Event-driven multi-agent deal tracker: a scraper streams hotel prices through Redpanda, and a scoring agent emails the matches | Next.js · Redpanda · PostgreSQL |
