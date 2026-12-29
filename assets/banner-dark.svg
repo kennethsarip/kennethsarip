@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
-<title id="t">Kenneth Sarip. Machine learning, AI agents and products for science. A DNA helix whose codons spell KENNETH.</title>
+<title id="t">Kenneth Sarip. Machine learning, AI agents and products for biology. A DNA helix whose codons spell KENNETH.</title>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -13,7 +13,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect width="1200" height="320" rx="14" fill="#0b1a20"/>
 <text x="56" y="128" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#eef6f3">Kenneth Sarip</text>
 <text x="58" y="176" font-size="23" fill="#8fa9a8">Machine learning, AI agents,</text>
-<text x="58" y="207" font-size="23" fill="#8fa9a8">and products for science</text>
+<text x="58" y="207" font-size="23" fill="#8fa9a8">and products for biology</text>
 <g transform="translate(508 132)"><g class="r" style="animation-delay:-0.000s"><path d="M0 -62V-2" stroke="#ffb454" stroke-width="5"/><path d="M0 2V62" stroke="#5cc8ff" stroke-width="5"/></g><circle class="q" style="animation-delay:-0.000s" r="8" fill="#4d6f73"/><circle class="p" style="animation-delay:-0.000s" r="8" fill="#eef6f3"/></g>
 <text class="m" x="508" y="238" font-size="17" text-anchor="middle" fill="#ffb454">A</text>
 <g transform="translate(539 132)"><g class="r" style="animation-delay:-0.643s"><path d="M0 -62V-2" stroke="#ffb454" stroke-width="5"/><path d="M0 2V62" stroke="#5cc8ff" stroke-width="5"/></g><circle class="q" style="animation-delay:-0.643s" r="8" fill="#4d6f73"/><circle class="p" style="animation-delay:-0.643s" r="8" fill="#eef6f3"/></g>

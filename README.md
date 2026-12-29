@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Kenneth Sarip: machine learning, AI agents, and products for science. A DNA helix whose codons spell KENNETH.">
+  <img src="assets/banner-light.svg" width="100%" alt="Kenneth Sarip: machine learning, AI agents, and products for biology. A DNA helix whose codons spell KENNETH.">
 </picture>
 
 <sub>The helix is real genetic code, and if you translate it into amino acids it spells my name.</sub>
@@ -17,7 +17,7 @@ Before that, I was a Machine Learning Engineer (Contract) at **NeuroAge Therapeu
 
 I got my start in research at **Stanford** in the summer of 2025, studying whether near-infrared light could stand in for an MRI when tracking the fluid that flows around the brain. At Berkeley, I was also External Vice President of **Computational Biology @ Berkeley** in 2026, where I pitched labs and bio software companies and brought in 6 contracted projects for 36 students.
 
-### Science and health projects
+### Biology projects
 
 | Project | What it is | Stack |
 |---|---|---|
